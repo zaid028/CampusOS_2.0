@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+prisma/dev.db
+prisma/dev.db-journal
+debug.log
+tsconfig.tsbuildinfo
+test-results/
+playwright-report/
+website-inspiration-elements/
+.agents/
+mcp_config.json
+.mcp.json
+archive/
